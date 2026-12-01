@@ -5,14 +5,14 @@
     "full_name": "elastic/elasticsearch",
     "html_url": "https://github.com/elastic/elasticsearch",
     "description": "Free and Open Source, Distributed, RESTful Search Engine",
-    "stargazers_count": 78849,
-    "forks_count": 26132,
-    "watchers_count": 78849,
+    "stargazers_count": 78896,
+    "forks_count": 26134,
+    "watchers_count": 78896,
     "subscribers_count": 2632,
-    "open_issues_count": 6731,
+    "open_issues_count": 6727,
     "language": "Java",
-    "updated_at": "2026-11-30T10:49:32Z",
-    "score": 0.99353
+    "updated_at": "2026-12-01T17:51:30Z",
+    "score": 0.99357
   },
   {
     "id": 156018,
@@ -20,14 +20,14 @@
     "full_name": "redis/redis",
     "html_url": "https://github.com/redis/redis",
     "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
-    "stargazers_count": 77805,
-    "forks_count": 24978,
-    "watchers_count": 77805,
+    "stargazers_count": 77870,
+    "forks_count": 24982,
+    "watchers_count": 77870,
     "subscribers_count": 2511,
     "open_issues_count": 3159,
     "language": "C",
-    "updated_at": "2026-11-30T11:14:28Z",
-    "score": 0.94601
+    "updated_at": "2026-12-01T17:38:20Z",
+    "score": 0.94621
   },
   {
     "id": 11225014,
@@ -35,14 +35,14 @@
     "full_name": "etcd-io/etcd",
     "html_url": "https://github.com/etcd-io/etcd",
     "description": "Distributed reliable key-value store for the most critical data of a distributed system",
-    "stargazers_count": 52686,
-    "forks_count": 10644,
-    "watchers_count": 52686,
-    "subscribers_count": 1275,
-    "open_issues_count": 575,
+    "stargazers_count": 52688,
+    "forks_count": 10642,
+    "watchers_count": 52688,
+    "subscribers_count": 1274,
+    "open_issues_count": 568,
     "language": "Go",
-    "updated_at": "2026-11-30T11:10:53Z",
-    "score": 0.53969
+    "updated_at": "2026-12-01T18:28:54Z",
+    "score": 0.53935
   },
   {
     "id": 16563587,
@@ -50,14 +50,14 @@
     "full_name": "cockroachdb/cockroach",
     "html_url": "https://github.com/cockroachdb/cockroach",
     "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
-    "stargazers_count": 32647,
-    "forks_count": 4176,
-    "watchers_count": 32647,
+    "stargazers_count": 32649,
+    "forks_count": 4178,
+    "watchers_count": 32649,
     "subscribers_count": 669,
-    "open_issues_count": 7732,
+    "open_issues_count": 7720,
     "language": "Go",
-    "updated_at": "2026-11-29T20:05:15Z",
-    "score": 0.33874
+    "updated_at": "2026-12-01T12:19:55Z",
+    "score": 0.33862
   },
   {
     "id": 108110,
@@ -65,14 +65,14 @@
     "full_name": "mongodb/mongo",
     "html_url": "https://github.com/mongodb/mongo",
     "description": "The MongoDB Database",
-    "stargazers_count": 28758,
+    "stargazers_count": 28777,
     "forks_count": 5859,
-    "watchers_count": 28758,
+    "watchers_count": 28777,
     "subscribers_count": 1238,
-    "open_issues_count": 52,
+    "open_issues_count": 51,
     "language": "C++",
-    "updated_at": "2026-11-30T11:08:38Z",
-    "score": 0.29724
+    "updated_at": "2026-12-01T17:59:59Z",
+    "score": 0.29725
   },
   {
     "id": 13124802,
@@ -80,14 +80,14 @@
     "full_name": "influxdata/influxdb",
     "html_url": "https://github.com/influxdata/influxdb",
     "description": "Scalable datastore for metrics, events, and real-time analytics",
-    "stargazers_count": 31839,
-    "forks_count": 3767,
-    "watchers_count": 31839,
+    "stargazers_count": 31838,
+    "forks_count": 3766,
+    "watchers_count": 31838,
     "subscribers_count": 713,
-    "open_issues_count": 2182,
+    "open_issues_count": 2180,
     "language": "Rust",
-    "updated_at": "2026-11-30T09:14:20Z",
-    "score": 0.29418
+    "updated_at": "2026-12-01T16:28:47Z",
+    "score": 0.29403
   },
   {
     "id": 927442,
@@ -95,14 +95,14 @@
     "full_name": "postgres/postgres",
     "html_url": "https://github.com/postgres/postgres",
     "description": "Mirror of the official PostgreSQL GIT repository. Note that this is just a *mirror* - we don't work with pull requests on github. To contribute, please see https://wiki.postgresql.org/wiki/Submitting_a_Patch",
-    "stargazers_count": 23009,
-    "forks_count": 6089,
-    "watchers_count": 23009,
+    "stargazers_count": 23022,
+    "forks_count": 6090,
+    "watchers_count": 23022,
     "subscribers_count": 590,
     "open_issues_count": 0,
     "language": "C",
-    "updated_at": "2026-11-30T09:39:37Z",
-    "score": 0.22724
+    "updated_at": "2026-12-01T11:56:32Z",
+    "score": 0.22725
   },
   {
     "id": 11008207,
@@ -110,14 +110,14 @@
     "full_name": "vitessio/vitess",
     "html_url": "https://github.com/vitessio/vitess",
     "description": "Vitess is a database clustering system for horizontal scaling of MySQL.",
-    "stargazers_count": 21438,
-    "forks_count": 2456,
-    "watchers_count": 21438,
+    "stargazers_count": 21441,
+    "forks_count": 2457,
+    "watchers_count": 21441,
     "subscribers_count": 470,
-    "open_issues_count": 1180,
+    "open_issues_count": 1191,
     "language": "Go",
-    "updated_at": "2026-11-29T19:11:57Z",
-    "score": 0.18216
+    "updated_at": "2026-12-01T10:59:25Z",
+    "score": 0.18219
   },
   {
     "id": 84240850,
@@ -125,14 +125,14 @@
     "full_name": "timescale/timescaledb",
     "html_url": "https://github.com/timescale/timescaledb",
     "description": "A time-series database for high-performance real-time analytics packaged as a Postgres extension",
-    "stargazers_count": 23911,
-    "forks_count": 1188,
-    "watchers_count": 23911,
+    "stargazers_count": 23916,
+    "forks_count": 1189,
+    "watchers_count": 23916,
     "subscribers_count": 310,
-    "open_issues_count": 480,
+    "open_issues_count": 486,
     "language": "C",
-    "updated_at": "2026-11-30T10:53:44Z",
-    "score": 0.17862
+    "updated_at": "2026-12-01T11:09:39Z",
+    "score": 0.17861
   },
   {
     "id": 41349039,
@@ -140,14 +140,14 @@
     "full_name": "dgraph-io/dgraph",
     "html_url": "https://github.com/dgraph-io/dgraph",
     "description": "high-performance graph database for real-time use cases",
-    "stargazers_count": 21846,
+    "stargazers_count": 21847,
     "forks_count": 1615,
-    "watchers_count": 21846,
+    "watchers_count": 21847,
     "subscribers_count": 354,
-    "open_issues_count": 124,
+    "open_issues_count": 120,
     "language": "Go",
-    "updated_at": "2026-11-29T03:34:39Z",
-    "score": 0.16575
+    "updated_at": "2026-12-01T06:31:20Z",
+    "score": 0.16564
   },
   {
     "id": 28449431,
@@ -155,14 +155,14 @@
     "full_name": "scylladb/scylladb",
     "html_url": "https://github.com/scylladb/scylladb",
     "description": "NoSQL data store using the Seastar framework, compatible with Apache Cassandra and Amazon DynamoDB",
-    "stargazers_count": 15859,
-    "forks_count": 1541,
-    "watchers_count": 15859,
+    "stargazers_count": 15861,
+    "forks_count": 1539,
+    "watchers_count": 15861,
     "subscribers_count": 340,
-    "open_issues_count": 2818,
+    "open_issues_count": 2838,
     "language": "C++",
-    "updated_at": "2026-11-30T10:34:03Z",
-    "score": 0.1341
+    "updated_at": "2026-12-01T15:55:42Z",
+    "score": 0.13419
   },
   {
     "id": 24494032,
@@ -170,14 +170,14 @@
     "full_name": "mysql/mysql-server",
     "html_url": "https://github.com/mysql/mysql-server",
     "description": "MySQL Server, the world's most popular open source database, and MySQL Cluster, a real-time, open source transactional database.",
-    "stargazers_count": 12537,
+    "stargazers_count": 12540,
     "forks_count": 4442,
-    "watchers_count": 12537,
+    "watchers_count": 12540,
     "subscribers_count": 553,
-    "open_issues_count": 153,
+    "open_issues_count": 152,
     "language": "C++",
-    "updated_at": "2026-11-30T06:16:21Z",
-    "score": 0.12712
+    "updated_at": "2026-12-01T02:13:27Z",
+    "score": 0.12709
   },
   {
     "id": 206424,
@@ -185,14 +185,14 @@
     "full_name": "apache/cassandra",
     "html_url": "https://github.com/apache/cassandra",
     "description": "Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.",
-    "stargazers_count": 10172,
-    "forks_count": 4056,
-    "watchers_count": 10172,
-    "subscribers_count": 453,
-    "open_issues_count": 584,
+    "stargazers_count": 10174,
+    "forks_count": 4058,
+    "watchers_count": 10174,
+    "subscribers_count": 451,
+    "open_issues_count": 585,
     "language": "Java",
-    "updated_at": "2026-11-29T19:44:20Z",
-    "score": 0.10326
+    "updated_at": "2026-12-01T10:43:40Z",
+    "score": 0.10319
   },
   {
     "id": 2649214,
@@ -200,14 +200,14 @@
     "full_name": "arangodb/arangodb",
     "html_url": "https://github.com/arangodb/arangodb",
     "description": "🥑 ArangoDB is a native multi-model database with flexible data models for documents, graphs, and key-values. Build high performance applications using a convenient SQL-like query language or JavaScript extensions.",
-    "stargazers_count": 14307,
+    "stargazers_count": 14310,
     "forks_count": 912,
-    "watchers_count": 14307,
-    "subscribers_count": 315,
-    "open_issues_count": 852,
+    "watchers_count": 14310,
+    "subscribers_count": 314,
+    "open_issues_count": 851,
     "language": "C++",
-    "updated_at": "2026-11-30T10:34:55Z",
-    "score": 0.10187
+    "updated_at": "2026-12-01T18:46:34Z",
+    "score": 0.1018
   },
   {
     "id": 176278485,
@@ -215,14 +215,14 @@
     "full_name": "sqlite/sqlite",
     "html_url": "https://github.com/sqlite/sqlite",
     "description": "Official Git mirror of the SQLite source tree",
-    "stargazers_count": 11197,
-    "forks_count": 1740,
-    "watchers_count": 11197,
+    "stargazers_count": 11213,
+    "forks_count": 1743,
+    "watchers_count": 11213,
     "subscribers_count": 152,
     "open_issues_count": 26,
     "language": "C",
-    "updated_at": "2026-11-30T09:14:34Z",
-    "score": 0.07322
+    "updated_at": "2026-12-01T16:50:49Z",
+    "score": 0.07334
   },
   {
     "id": 911980,
@@ -234,9 +234,9 @@
     "forks_count": 442,
     "watchers_count": 3689,
     "subscribers_count": 140,
-    "open_issues_count": 1868,
+    "open_issues_count": 1874,
     "language": "Lua",
     "updated_at": "2026-11-29T06:37:26Z",
-    "score": 0.01208
+    "score": 0.01214
   }
 ]
