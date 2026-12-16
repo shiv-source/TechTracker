@@ -5,14 +5,14 @@
     "full_name": "puppeteer/puppeteer",
     "html_url": "https://github.com/puppeteer/puppeteer",
     "description": "JavaScript API for Chrome and Firefox",
-    "stargazers_count": 95961,
-    "forks_count": 9584,
-    "watchers_count": 95961,
-    "subscribers_count": 1173,
-    "open_issues_count": 191,
+    "stargazers_count": 95960,
+    "forks_count": 9585,
+    "watchers_count": 95960,
+    "subscribers_count": 1174,
+    "open_issues_count": 198,
     "language": "TypeScript",
-    "updated_at": "2026-12-15T16:31:22Z",
-    "score": 0.91434
+    "updated_at": "2026-12-16T09:52:12Z",
+    "score": 0.91446
   },
   {
     "id": 221981891,
@@ -20,14 +20,14 @@
     "full_name": "microsoft/playwright",
     "html_url": "https://github.com/microsoft/playwright",
     "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
-    "stargazers_count": 102587,
-    "forks_count": 7198,
-    "watchers_count": 102587,
-    "subscribers_count": 646,
-    "open_issues_count": 26,
+    "stargazers_count": 102642,
+    "forks_count": 7200,
+    "watchers_count": 102642,
+    "subscribers_count": 647,
+    "open_issues_count": 36,
     "language": "TypeScript",
-    "updated_at": "2026-12-15T20:47:20Z",
-    "score": 0.837
+    "updated_at": "2026-12-16T13:15:55Z",
+    "score": 0.83762
   },
   {
     "id": 7613257,
@@ -36,13 +36,13 @@
     "html_url": "https://github.com/SeleniumHQ/selenium",
     "description": "A browser automation framework and ecosystem.",
     "stargazers_count": 34660,
-    "forks_count": 8749,
+    "forks_count": 8750,
     "watchers_count": 34660,
     "subscribers_count": 1235,
-    "open_issues_count": 194,
+    "open_issues_count": 193,
     "language": "Java",
-    "updated_at": "2026-12-15T08:48:15Z",
-    "score": 0.53111
+    "updated_at": "2026-12-16T12:12:33Z",
+    "score": 0.53096
   },
   {
     "id": 15062869,
@@ -50,14 +50,14 @@
     "full_name": "jestjs/jest",
     "html_url": "https://github.com/jestjs/jest",
     "description": "Delightful JavaScript Testing.",
-    "stargazers_count": 45462,
+    "stargazers_count": 45463,
     "forks_count": 6775,
-    "watchers_count": 45462,
+    "watchers_count": 45463,
     "subscribers_count": 558,
-    "open_issues_count": 312,
+    "open_issues_count": 310,
     "language": "TypeScript",
-    "updated_at": "2026-12-15T20:37:18Z",
-    "score": 0.49112
+    "updated_at": "2026-12-16T12:09:38Z",
+    "score": 0.49087
   },
   {
     "id": 31629751,
@@ -65,14 +65,14 @@
     "full_name": "cypress-io/cypress",
     "html_url": "https://github.com/cypress-io/cypress",
     "description": "Fast, easy and reliable testing for anything that runs in a browser.",
-    "stargazers_count": 51065,
-    "forks_count": 3566,
-    "watchers_count": 51065,
+    "stargazers_count": 51068,
+    "forks_count": 3569,
+    "watchers_count": 51068,
     "subscribers_count": 604,
-    "open_issues_count": 823,
+    "open_issues_count": 815,
     "language": "TypeScript",
-    "updated_at": "2026-12-15T19:08:56Z",
-    "score": 0.46849
+    "updated_at": "2026-12-16T12:49:54Z",
+    "score": 0.46801
   },
   {
     "id": 1451352,
@@ -80,14 +80,14 @@
     "full_name": "mochajs/mocha",
     "html_url": "https://github.com/mochajs/mocha",
     "description": "☕️ Classic, reliable, trusted test framework for Node.js and the browser",
-    "stargazers_count": 22906,
+    "stargazers_count": 22907,
     "forks_count": 3216,
-    "watchers_count": 22906,
+    "watchers_count": 22907,
     "subscribers_count": 381,
     "open_issues_count": 258,
     "language": "JavaScript",
-    "updated_at": "2026-12-14T12:55:52Z",
-    "score": 0.24348
+    "updated_at": "2026-12-16T03:32:02Z",
+    "score": 0.24341
   },
   {
     "id": 37489525,
@@ -95,14 +95,14 @@
     "full_name": "pytest-dev/pytest",
     "html_url": "https://github.com/pytest-dev/pytest",
     "description": "The pytest framework makes it easy to write small tests, yet scales to support complex functional testing",
-    "stargazers_count": 14886,
-    "forks_count": 3886,
-    "watchers_count": 14886,
-    "subscribers_count": 221,
+    "stargazers_count": 14893,
+    "forks_count": 3885,
+    "watchers_count": 14893,
+    "subscribers_count": 220,
     "open_issues_count": 1004,
     "language": "Python",
-    "updated_at": "2026-12-15T20:29:00Z",
-    "score": 0.2372
+    "updated_at": "2026-12-16T12:33:23Z",
+    "score": 0.23708
   },
   {
     "id": 45942274,
@@ -117,7 +117,7 @@
     "open_issues_count": 282,
     "language": "JavaScript",
     "updated_at": "2026-12-14T19:06:26Z",
-    "score": 0.18056
+    "score": 0.1805
   },
   {
     "id": 434708679,
@@ -125,14 +125,14 @@
     "full_name": "vitest-dev/vitest",
     "html_url": "https://github.com/vitest-dev/vitest",
     "description": "Next generation testing framework powered by Vite.",
-    "stargazers_count": 17613,
-    "forks_count": 2336,
-    "watchers_count": 17613,
+    "stargazers_count": 17616,
+    "forks_count": 2335,
+    "watchers_count": 17616,
     "subscribers_count": 83,
-    "open_issues_count": 431,
+    "open_issues_count": 424,
     "language": "TypeScript",
-    "updated_at": "2026-12-15T20:39:01Z",
-    "score": 0.1716
+    "updated_at": "2026-12-16T11:43:00Z",
+    "score": 0.17119
   },
   {
     "id": 84009,
@@ -140,14 +140,14 @@
     "full_name": "jasmine/jasmine",
     "html_url": "https://github.com/jasmine/jasmine",
     "description": "Simple JavaScript testing framework for browsers and node.js",
-    "stargazers_count": 15814,
-    "forks_count": 2239,
-    "watchers_count": 15814,
+    "stargazers_count": 15813,
+    "forks_count": 2238,
+    "watchers_count": 15813,
     "subscribers_count": 418,
     "open_issues_count": 7,
     "language": "JavaScript",
-    "updated_at": "2026-12-15T12:47:01Z",
-    "score": 0.16558
+    "updated_at": "2026-12-16T10:23:49Z",
+    "score": 0.1655
   },
   {
     "id": 2560988,
@@ -162,7 +162,7 @@
     "open_issues_count": 398,
     "language": "JavaScript",
     "updated_at": "2026-12-08T01:48:38Z",
-    "score": 0.13792
+    "score": 0.13788
   },
   {
     "id": 20506004,
@@ -177,7 +177,7 @@
     "open_issues_count": 49,
     "language": "Swift",
     "updated_at": "2026-12-13T20:04:06Z",
-    "score": 0.07884
+    "score": 0.07881
   },
   {
     "id": 2931111,
@@ -192,7 +192,7 @@
     "open_issues_count": 30,
     "language": "JavaScript",
     "updated_at": "2026-12-10T13:43:19Z",
-    "score": 0.057
+    "score": 0.05698
   },
   {
     "id": 37796696,
@@ -215,14 +215,14 @@
     "full_name": "testem/testem",
     "html_url": "https://github.com/testem/testem",
     "description": "Test'em 'Scripts! A test runner that makes Javascript unit testing fun.",
-    "stargazers_count": 2915,
-    "forks_count": 416,
-    "watchers_count": 2915,
+    "stargazers_count": 2914,
+    "forks_count": 417,
+    "watchers_count": 2914,
     "subscribers_count": 63,
     "open_issues_count": 44,
     "language": "JavaScript",
-    "updated_at": "2026-11-30T06:24:02Z",
-    "score": 0.01139
+    "updated_at": "2026-12-16T12:48:22Z",
+    "score": 0.0114
   },
   {
     "id": 14731610,
