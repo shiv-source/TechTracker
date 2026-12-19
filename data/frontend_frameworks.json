@@ -5,14 +5,14 @@
     "full_name": "react/react",
     "html_url": "https://github.com/react/react",
     "description": "The library for web and native user interfaces.",
-    "stargazers_count": 251493,
+    "stargazers_count": 251503,
     "forks_count": 51917,
-    "watchers_count": 251493,
-    "subscribers_count": 6593,
-    "open_issues_count": 1736,
+    "watchers_count": 251503,
+    "subscribers_count": 6589,
+    "open_issues_count": 1737,
     "language": "JavaScript",
-    "updated_at": "2026-12-18T07:40:34Z",
-    "score": 0.91016
+    "updated_at": "2026-12-19T07:28:59Z",
+    "score": 0.91012
   },
   {
     "id": 2126244,
@@ -20,14 +20,14 @@
     "full_name": "twbs/bootstrap",
     "html_url": "https://github.com/twbs/bootstrap",
     "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-    "stargazers_count": 175216,
-    "forks_count": 78690,
-    "watchers_count": 175216,
-    "subscribers_count": 6595,
-    "open_issues_count": 339,
+    "stargazers_count": 175212,
+    "forks_count": 78688,
+    "watchers_count": 175212,
+    "subscribers_count": 6593,
+    "open_issues_count": 328,
     "language": "JavaScript",
-    "updated_at": "2026-12-18T05:42:48Z",
-    "score": 0.7574
+    "updated_at": "2026-12-19T03:35:28Z",
+    "score": 0.75698
   },
   {
     "id": 11730342,
@@ -35,14 +35,14 @@
     "full_name": "vuejs/vue",
     "html_url": "https://github.com/vuejs/vue",
     "description": "This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core",
-    "stargazers_count": 210639,
-    "forks_count": 33563,
-    "watchers_count": 210639,
-    "subscribers_count": 5711,
+    "stargazers_count": 210604,
+    "forks_count": 33562,
+    "watchers_count": 210604,
+    "subscribers_count": 5710,
     "open_issues_count": 640,
     "language": "TypeScript",
-    "updated_at": "2026-12-18T07:03:11Z",
-    "score": 0.69295
+    "updated_at": "2026-12-19T02:28:01Z",
+    "score": 0.6928
   },
   {
     "id": 24195339,
@@ -50,14 +50,14 @@
     "full_name": "angular/angular",
     "html_url": "https://github.com/angular/angular",
     "description": "Deliver web apps with confidence 🚀",
-    "stargazers_count": 101587,
-    "forks_count": 27481,
-    "watchers_count": 101587,
-    "subscribers_count": 2966,
-    "open_issues_count": 769,
+    "stargazers_count": 101606,
+    "forks_count": 27487,
+    "watchers_count": 101606,
+    "subscribers_count": 2964,
+    "open_issues_count": 756,
     "language": "TypeScript",
-    "updated_at": "2026-12-18T07:31:33Z",
-    "score": 0.34373
+    "updated_at": "2026-12-19T06:50:40Z",
+    "score": 0.34335
   },
   {
     "id": 74293321,
@@ -65,14 +65,14 @@
     "full_name": "sveltejs/svelte",
     "html_url": "https://github.com/sveltejs/svelte",
     "description": "web development for the rest of us",
-    "stargazers_count": 90224,
-    "forks_count": 5493,
-    "watchers_count": 90224,
+    "stargazers_count": 90241,
+    "forks_count": 5502,
+    "watchers_count": 90241,
     "subscribers_count": 904,
-    "open_issues_count": 913,
+    "open_issues_count": 921,
     "language": "JavaScript",
-    "updated_at": "2026-12-18T07:27:54Z",
-    "score": 0.20933
+    "updated_at": "2026-12-19T07:20:01Z",
+    "score": 0.20964
   },
   {
     "id": 106017343,
@@ -80,14 +80,14 @@
     "full_name": "tailwindlabs/tailwindcss",
     "html_url": "https://github.com/tailwindlabs/tailwindcss",
     "description": "A utility-first CSS framework for rapid UI development.",
-    "stargazers_count": 99220,
-    "forks_count": 5820,
-    "watchers_count": 99220,
-    "subscribers_count": 746,
-    "open_issues_count": 155,
+    "stargazers_count": 99194,
+    "forks_count": 5822,
+    "watchers_count": 99194,
+    "subscribers_count": 743,
+    "open_issues_count": 150,
     "language": "TypeScript",
-    "updated_at": "2026-12-18T06:33:27Z",
-    "score": 0.20815
+    "updated_at": "2026-12-19T07:07:51Z",
+    "score": 0.20787
   },
   {
     "id": 167174,
@@ -95,14 +95,14 @@
     "full_name": "jquery/jquery",
     "html_url": "https://github.com/jquery/jquery",
     "description": "jQuery JavaScript Library",
-    "stargazers_count": 60101,
-    "forks_count": 20629,
-    "watchers_count": 60101,
+    "stargazers_count": 60121,
+    "forks_count": 20624,
+    "watchers_count": 60121,
     "subscribers_count": 3121,
     "open_issues_count": 101,
     "language": "JavaScript",
-    "updated_at": "2026-12-18T07:03:50Z",
-    "score": 0.19425
+    "updated_at": "2026-12-19T06:55:44Z",
+    "score": 0.19426
   },
   {
     "id": 3678731,
@@ -110,14 +110,14 @@
     "full_name": "webpack/webpack",
     "html_url": "https://github.com/webpack/webpack",
     "description": "A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through \"loaders\", modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff.",
-    "stargazers_count": 66007,
-    "forks_count": 9558,
-    "watchers_count": 66007,
-    "subscribers_count": 1405,
-    "open_issues_count": 99,
+    "stargazers_count": 66010,
+    "forks_count": 9559,
+    "watchers_count": 66010,
+    "subscribers_count": 1404,
+    "open_issues_count": 107,
     "language": "JavaScript",
-    "updated_at": "2026-12-17T23:30:25Z",
-    "score": 0.14319
+    "updated_at": "2026-12-19T02:17:16Z",
+    "score": 0.14341
   },
   {
     "id": 71995937,
@@ -126,13 +126,13 @@
     "html_url": "https://github.com/nuxt/nuxt",
     "description": "The full-stack Vue framework.",
     "stargazers_count": 61134,
-    "forks_count": 5860,
+    "forks_count": 5857,
     "watchers_count": 61134,
-    "subscribers_count": 786,
-    "open_issues_count": 518,
+    "subscribers_count": 783,
+    "open_issues_count": 513,
     "language": "TypeScript",
-    "updated_at": "2026-12-18T07:20:09Z",
-    "score": 0.12023
+    "updated_at": "2026-12-19T06:52:18Z",
+    "score": 0.12001
   },
   {
     "id": 1801829,
@@ -141,12 +141,12 @@
     "html_url": "https://github.com/emberjs/ember.js",
     "description": "Ember.js - A JavaScript framework for creating ambitious web applications",
     "stargazers_count": 22578,
-    "forks_count": 4163,
+    "forks_count": 4164,
     "watchers_count": 22578,
     "subscribers_count": 806,
-    "open_issues_count": 292,
+    "open_issues_count": 296,
     "language": "JavaScript",
-    "updated_at": "2026-12-18T06:48:32Z",
-    "score": 0.00692
+    "updated_at": "2026-12-19T02:59:52Z",
+    "score": 0.00704
   }
 ]
