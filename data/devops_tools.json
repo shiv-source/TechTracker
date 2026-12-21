@@ -5,14 +5,14 @@
     "full_name": "kubernetes/kubernetes",
     "html_url": "https://github.com/kubernetes/kubernetes",
     "description": "Production-Grade Container Scheduling and Management",
-    "stargazers_count": 127836,
+    "stargazers_count": 127850,
     "forks_count": 44611,
-    "watchers_count": 127836,
+    "watchers_count": 127850,
     "subscribers_count": 3244,
-    "open_issues_count": 3355,
+    "open_issues_count": 3349,
     "language": "Go",
-    "updated_at": "2026-12-20T07:05:56Z",
-    "score": 0.98702
+    "updated_at": "2026-12-21T08:07:53Z",
+    "score": 0.98687
   },
   {
     "id": 7691631,
@@ -20,14 +20,14 @@
     "full_name": "moby/moby",
     "html_url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
-    "stargazers_count": 72416,
+    "stargazers_count": 72429,
     "forks_count": 19285,
-    "watchers_count": 72416,
-    "subscribers_count": 2832,
-    "open_issues_count": 4026,
+    "watchers_count": 72429,
+    "subscribers_count": 2831,
+    "open_issues_count": 4028,
     "language": "Go",
-    "updated_at": "2026-12-20T06:27:35Z",
-    "score": 0.56892
+    "updated_at": "2026-12-21T08:18:01Z",
+    "score": 0.56883
   },
   {
     "id": 3638964,
@@ -35,14 +35,14 @@
     "full_name": "ansible/ansible",
     "html_url": "https://github.com/ansible/ansible",
     "description": "Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate everything from code deployment to network configuration to cloud management, in a language that approaches plain English, using SSH, with no agents to install on remote systems. https://docs.ansible.com.",
-    "stargazers_count": 71850,
+    "stargazers_count": 71867,
     "forks_count": 24337,
-    "watchers_count": 71850,
+    "watchers_count": 71867,
     "subscribers_count": 1907,
     "open_issues_count": 924,
     "language": "Python",
-    "updated_at": "2026-12-20T06:34:28Z",
-    "score": 0.53161
+    "updated_at": "2026-12-21T07:46:20Z",
+    "score": 0.53163
   },
   {
     "id": 6838921,
@@ -50,14 +50,14 @@
     "full_name": "prometheus/prometheus",
     "html_url": "https://github.com/prometheus/prometheus",
     "description": "The Prometheus monitoring system and time series database.",
-    "stargazers_count": 68454,
-    "forks_count": 11151,
-    "watchers_count": 68454,
-    "subscribers_count": 1146,
-    "open_issues_count": 1273,
+    "stargazers_count": 68477,
+    "forks_count": 11165,
+    "watchers_count": 68477,
+    "subscribers_count": 1147,
+    "open_issues_count": 1295,
     "language": "Go",
-    "updated_at": "2026-12-20T06:37:28Z",
-    "score": 0.41928
+    "updated_at": "2026-12-21T07:23:15Z",
+    "score": 0.41968
   },
   {
     "id": 17728164,
@@ -65,14 +65,14 @@
     "full_name": "hashicorp/terraform",
     "html_url": "https://github.com/hashicorp/terraform",
     "description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
-    "stargazers_count": 50526,
-    "forks_count": 10582,
-    "watchers_count": 50526,
+    "stargazers_count": 50539,
+    "forks_count": 10583,
+    "watchers_count": 50539,
     "subscribers_count": 1148,
-    "open_issues_count": 1960,
+    "open_issues_count": 1962,
     "language": "Go",
-    "updated_at": "2026-12-20T07:42:19Z",
-    "score": 0.33732
+    "updated_at": "2026-12-21T07:42:27Z",
+    "score": 0.33733
   },
   {
     "id": 26783295,
@@ -80,14 +80,14 @@
     "full_name": "Kong/kong",
     "html_url": "https://github.com/Kong/kong",
     "description": "🦍 The API and AI Gateway",
-    "stargazers_count": 44515,
+    "stargazers_count": 44524,
     "forks_count": 5261,
-    "watchers_count": 44515,
+    "watchers_count": 44524,
     "subscribers_count": 988,
-    "open_issues_count": 252,
+    "open_issues_count": 253,
     "language": "Lua",
-    "updated_at": "2026-12-20T02:03:29Z",
-    "score": 0.25381
+    "updated_at": "2026-12-21T08:03:13Z",
+    "score": 0.25384
   },
   {
     "id": 1103607,
@@ -95,14 +95,14 @@
     "full_name": "jenkinsci/jenkins",
     "html_url": "https://github.com/jenkinsci/jenkins",
     "description": "Jenkins automation server",
-    "stargazers_count": 26863,
-    "forks_count": 9879,
-    "watchers_count": 26863,
+    "stargazers_count": 26862,
+    "forks_count": 9880,
+    "watchers_count": 26862,
     "subscribers_count": 845,
-    "open_issues_count": 3680,
+    "open_issues_count": 3664,
     "language": "Java",
-    "updated_at": "2026-12-20T06:32:50Z",
-    "score": 0.22875
+    "updated_at": "2026-12-21T05:58:02Z",
+    "score": 0.22847
   },
   {
     "id": 120896210,
@@ -110,14 +110,14 @@
     "full_name": "argoproj/argo-cd",
     "html_url": "https://github.com/argoproj/argo-cd",
     "description": "Declarative Continuous Deployment for Kubernetes",
-    "stargazers_count": 24851,
-    "forks_count": 8162,
-    "watchers_count": 24851,
+    "stargazers_count": 24859,
+    "forks_count": 8169,
+    "watchers_count": 24859,
     "subscribers_count": 225,
-    "open_issues_count": 4527,
+    "open_issues_count": 4537,
     "language": "Go",
-    "updated_at": "2026-12-20T07:05:55Z",
-    "score": 0.19896
+    "updated_at": "2026-12-21T06:29:59Z",
+    "score": 0.19903
   },
   {
     "id": 43723161,
@@ -125,13 +125,13 @@
     "full_name": "helm/helm",
     "html_url": "https://github.com/helm/helm",
     "description": "The Kubernetes Package Manager",
-    "stargazers_count": 30793,
-    "forks_count": 8000,
-    "watchers_count": 30793,
+    "stargazers_count": 30792,
+    "forks_count": 8002,
+    "watchers_count": 30792,
     "subscribers_count": 517,
-    "open_issues_count": 586,
+    "open_issues_count": 588,
     "language": "Go",
-    "updated_at": "2026-12-20T05:20:04Z",
+    "updated_at": "2026-12-20T19:03:46Z",
     "score": 0.19225
   },
   {
@@ -140,14 +140,14 @@
     "full_name": "rancher/rancher",
     "html_url": "https://github.com/rancher/rancher",
     "description": "Complete container management platform",
-    "stargazers_count": 26460,
+    "stargazers_count": 26458,
     "forks_count": 3260,
-    "watchers_count": 26460,
+    "watchers_count": 26458,
     "subscribers_count": 615,
-    "open_issues_count": 3435,
+    "open_issues_count": 3442,
     "language": "Go",
-    "updated_at": "2026-12-20T05:47:56Z",
-    "score": 0.17879
+    "updated_at": "2026-12-20T12:12:31Z",
+    "score": 0.17876
   },
   {
     "id": 135516270,
@@ -155,14 +155,14 @@
     "full_name": "k3s-io/k3s",
     "html_url": "https://github.com/k3s-io/k3s",
     "description": "Lightweight Kubernetes",
-    "stargazers_count": 34750,
-    "forks_count": 2816,
-    "watchers_count": 34750,
-    "subscribers_count": 307,
-    "open_issues_count": 108,
+    "stargazers_count": 34758,
+    "forks_count": 2817,
+    "watchers_count": 34758,
+    "subscribers_count": 306,
+    "open_issues_count": 122,
     "language": "Go",
-    "updated_at": "2026-12-20T00:43:13Z",
-    "score": 0.16959
+    "updated_at": "2026-12-21T06:58:04Z",
+    "score": 0.16974
   },
   {
     "id": 481872,
@@ -171,13 +171,13 @@
     "html_url": "https://github.com/hashicorp/vagrant",
     "description": "Vagrant is a tool for building and distributing development environments.",
     "stargazers_count": 27249,
-    "forks_count": 4420,
+    "forks_count": 4419,
     "watchers_count": 27249,
     "subscribers_count": 700,
     "open_issues_count": 762,
     "language": "Ruby",
-    "updated_at": "2026-12-20T00:00:36Z",
-    "score": 0.16234
+    "updated_at": "2026-12-21T00:44:50Z",
+    "score": 0.1623
   },
   {
     "id": 2500088,
@@ -185,14 +185,14 @@
     "full_name": "gitlabhq/gitlabhq",
     "html_url": "https://github.com/gitlabhq/gitlabhq",
     "description": "GitLab CE Mirror | Please open new issues in our issue tracker on GitLab.com",
-    "stargazers_count": 24540,
-    "forks_count": 5871,
-    "watchers_count": 24540,
+    "stargazers_count": 24538,
+    "forks_count": 5870,
+    "watchers_count": 24538,
     "subscribers_count": 939,
     "open_issues_count": 42,
     "language": "Ruby",
-    "updated_at": "2026-12-20T01:20:50Z",
-    "score": 0.15721
+    "updated_at": "2026-12-20T21:50:55Z",
+    "score": 0.15718
   },
   {
     "id": 77144337,
@@ -200,14 +200,14 @@
     "full_name": "openfaas/faas",
     "html_url": "https://github.com/openfaas/faas",
     "description": "OpenFaaS - Serverless Functions Made Simple",
-    "stargazers_count": 26276,
-    "forks_count": 1954,
-    "watchers_count": 26276,
+    "stargazers_count": 26277,
+    "forks_count": 1953,
+    "watchers_count": 26277,
     "subscribers_count": 450,
     "open_issues_count": 31,
     "language": "Go",
-    "updated_at": "2026-12-20T06:46:15Z",
-    "score": 0.12748
+    "updated_at": "2026-12-20T23:36:16Z",
+    "score": 0.12747
   },
   {
     "id": 16554739,
@@ -219,10 +219,10 @@
     "forks_count": 5017,
     "watchers_count": 12661,
     "subscribers_count": 642,
-    "open_issues_count": 1146,
+    "open_issues_count": 1142,
     "language": "Go",
     "updated_at": "2026-12-19T15:22:11Z",
-    "score": 0.09791
+    "score": 0.09784
   },
   {
     "id": 99143276,
@@ -231,13 +231,13 @@
     "html_url": "https://github.com/velero-io/velero",
     "description": "Backup and migrate Kubernetes applications and their persistent volumes",
     "stargazers_count": 10414,
-    "forks_count": 1667,
+    "forks_count": 1670,
     "watchers_count": 10414,
     "subscribers_count": 133,
-    "open_issues_count": 849,
+    "open_issues_count": 846,
     "language": "Go",
-    "updated_at": "2026-12-17T14:57:31Z",
-    "score": 0.04845
+    "updated_at": "2026-12-20T15:29:50Z",
+    "score": 0.04841
   },
   {
     "id": 108278,
@@ -245,14 +245,14 @@
     "full_name": "chef/chef",
     "html_url": "https://github.com/chef/chef",
     "description": "Chef Infra, a powerful automation platform that transforms infrastructure into code automating how infrastructure is configured, deployed and managed across any environment, at any scale",
-    "stargazers_count": 8286,
+    "stargazers_count": 8287,
     "forks_count": 2520,
-    "watchers_count": 8286,
+    "watchers_count": 8287,
     "subscribers_count": 346,
     "open_issues_count": 406,
     "language": "Ruby",
-    "updated_at": "2026-12-19T05:59:54Z",
-    "score": 0.04493
+    "updated_at": "2026-12-20T08:52:29Z",
+    "score": 0.04492
   },
   {
     "id": 910744,
@@ -260,13 +260,13 @@
     "full_name": "puppetlabs/puppet",
     "html_url": "https://github.com/puppetlabs/puppet",
     "description": "Server automation framework and application",
-    "stargazers_count": 7990,
+    "stargazers_count": 7991,
     "forks_count": 2197,
-    "watchers_count": 7990,
+    "watchers_count": 7991,
     "subscribers_count": 446,
     "open_issues_count": 94,
     "language": "Ruby",
-    "updated_at": "2026-12-19T04:41:14Z",
+    "updated_at": "2026-12-20T08:52:26Z",
     "score": 0.04136
   },
   {
@@ -279,10 +279,10 @@
     "forks_count": 1289,
     "watchers_count": 9827,
     "subscribers_count": 319,
-    "open_issues_count": 114,
+    "open_issues_count": 117,
     "language": "Java",
     "updated_at": "2026-12-19T18:13:43Z",
-    "score": 0.04119
+    "score": 0.04122
   },
   {
     "id": 21591001,
@@ -290,14 +290,14 @@
     "full_name": "cloudflare/cfssl",
     "html_url": "https://github.com/cloudflare/cfssl",
     "description": "CFSSL: Cloudflare's PKI and TLS toolkit",
-    "stargazers_count": 9541,
-    "forks_count": 1163,
-    "watchers_count": 9541,
+    "stargazers_count": 9540,
+    "forks_count": 1162,
+    "watchers_count": 9540,
     "subscribers_count": 198,
-    "open_issues_count": 354,
+    "open_issues_count": 355,
     "language": "Go",
-    "updated_at": "2026-12-20T07:13:04Z",
-    "score": 0.03792
+    "updated_at": "2026-12-20T16:13:23Z",
+    "score": 0.03791
   },
   {
     "id": 49970739,
@@ -305,14 +305,14 @@
     "full_name": "DataDog/datadog-agent",
     "html_url": "https://github.com/DataDog/datadog-agent",
     "description": "Main repository for Datadog Agent",
-    "stargazers_count": 3787,
-    "forks_count": 1553,
-    "watchers_count": 3787,
+    "stargazers_count": 3788,
+    "forks_count": 1552,
+    "watchers_count": 3788,
     "subscribers_count": 516,
-    "open_issues_count": 848,
+    "open_issues_count": 834,
     "language": "Go",
-    "updated_at": "2026-12-20T03:10:38Z",
-    "score": 0.02797
+    "updated_at": "2026-12-20T14:01:40Z",
+    "score": 0.0278
   },
   {
     "id": 110027931,
@@ -320,14 +320,14 @@
     "full_name": "metallb/metallb",
     "html_url": "https://github.com/metallb/metallb",
     "description": "A network load-balancer implementation for Kubernetes using standard routing protocols",
-    "stargazers_count": 8441,
+    "stargazers_count": 8442,
     "forks_count": 1103,
-    "watchers_count": 8441,
+    "watchers_count": 8442,
     "subscribers_count": 97,
-    "open_issues_count": 99,
+    "open_issues_count": 98,
     "language": "Go",
-    "updated_at": "2026-12-20T01:58:02Z",
-    "score": 0.02626
+    "updated_at": "2026-12-21T04:47:12Z",
+    "score": 0.02625
   },
   {
     "id": 101660954,
@@ -336,12 +336,12 @@
     "html_url": "https://github.com/terraform-aws-modules/terraform-aws-vpc",
     "description": "Terraform module to create AWS VPC resources 🇺🇦",
     "stargazers_count": 3288,
-    "forks_count": 4623,
+    "forks_count": 4622,
     "watchers_count": 3288,
     "subscribers_count": 82,
     "open_issues_count": 12,
     "language": "HCL",
     "updated_at": "2026-12-20T04:50:01Z",
-    "score": 0.02023
+    "score": 0.02022
   }
 ]

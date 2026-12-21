@@ -5,13 +5,13 @@
     "full_name": "nodejs/node",
     "html_url": "https://github.com/nodejs/node",
     "description": "Node.js JavaScript runtime ✨🐢🚀✨",
-    "stargazers_count": 122625,
-    "forks_count": 37545,
-    "watchers_count": 122625,
-    "subscribers_count": 3030,
-    "open_issues_count": 1331,
+    "stargazers_count": 122651,
+    "forks_count": 37558,
+    "watchers_count": 122651,
+    "subscribers_count": 3031,
+    "open_issues_count": 1335,
     "language": "JavaScript",
-    "updated_at": "2026-12-20T06:27:47Z",
+    "updated_at": "2026-12-21T08:25:57Z",
     "score": 0.95522
   },
   {
@@ -20,14 +20,29 @@
     "full_name": "rust-lang/rust",
     "html_url": "https://github.com/rust-lang/rust",
     "description": "Empowering everyone to build reliable and efficient software.",
-    "stargazers_count": 121822,
-    "forks_count": 16222,
-    "watchers_count": 121822,
-    "subscribers_count": 1573,
-    "open_issues_count": 12761,
+    "stargazers_count": 121918,
+    "forks_count": 16234,
+    "watchers_count": 121918,
+    "subscribers_count": 1574,
+    "open_issues_count": 12791,
     "language": "Rust",
-    "updated_at": "2026-12-20T06:47:54Z",
-    "score": 0.80598
+    "updated_at": "2026-12-21T08:21:07Z",
+    "score": 0.80638
+  },
+  {
+    "id": 20929025,
+    "name": "TypeScript",
+    "full_name": "microsoft/TypeScript",
+    "html_url": "https://github.com/microsoft/TypeScript",
+    "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
+    "stargazers_count": 112118,
+    "forks_count": 13985,
+    "watchers_count": 112118,
+    "subscribers_count": 2242,
+    "open_issues_count": 5388,
+    "language": "Go",
+    "updated_at": "2026-12-21T08:14:32Z",
+    "score": 0.73658
   },
   {
     "id": 81598961,
@@ -35,14 +50,14 @@
     "full_name": "python/cpython",
     "html_url": "https://github.com/python/cpython",
     "description": "The Python programming language",
-    "stargazers_count": 76871,
-    "forks_count": 36103,
-    "watchers_count": 76871,
+    "stargazers_count": 76894,
+    "forks_count": 36114,
+    "watchers_count": 76894,
     "subscribers_count": 1679,
-    "open_issues_count": 9226,
+    "open_issues_count": 9188,
     "language": "Python",
-    "updated_at": "2026-12-20T06:48:30Z",
-    "score": 0.70807
+    "updated_at": "2026-12-21T08:25:57Z",
+    "score": 0.70784
   },
   {
     "id": 44838949,
@@ -50,14 +65,14 @@
     "full_name": "swiftlang/swift",
     "html_url": "https://github.com/swiftlang/swift",
     "description": "The Swift Programming Language",
-    "stargazers_count": 70727,
-    "forks_count": 11054,
-    "watchers_count": 70727,
+    "stargazers_count": 70736,
+    "forks_count": 11053,
+    "watchers_count": 70736,
     "subscribers_count": 2394,
-    "open_issues_count": 9737,
+    "open_issues_count": 9743,
     "language": "Swift",
-    "updated_at": "2026-12-20T07:24:24Z",
-    "score": 0.53682
+    "updated_at": "2026-12-21T08:12:50Z",
+    "score": 0.53667
   },
   {
     "id": 3432266,
@@ -65,14 +80,14 @@
     "full_name": "JetBrains/kotlin",
     "html_url": "https://github.com/JetBrains/kotlin",
     "description": "The Kotlin Programming Language. ",
-    "stargazers_count": 53817,
-    "forks_count": 6515,
-    "watchers_count": 53817,
+    "stargazers_count": 53823,
+    "forks_count": 6518,
+    "watchers_count": 53823,
     "subscribers_count": 1500,
-    "open_issues_count": 570,
+    "open_issues_count": 575,
     "language": "Kotlin",
-    "updated_at": "2026-12-20T04:02:53Z",
-    "score": 0.35842
+    "updated_at": "2026-12-21T06:02:52Z",
+    "score": 0.3584
   },
   {
     "id": 1903522,
@@ -80,14 +95,14 @@
     "full_name": "php/php-src",
     "html_url": "https://github.com/php/php-src",
     "description": "The PHP Interpreter",
-    "stargazers_count": 42017,
-    "forks_count": 8572,
-    "watchers_count": 42017,
+    "stargazers_count": 42021,
+    "forks_count": 8576,
+    "watchers_count": 42021,
     "subscribers_count": 1369,
-    "open_issues_count": 2510,
+    "open_issues_count": 2517,
     "language": "C",
-    "updated_at": "2026-12-20T03:51:52Z",
-    "score": 0.31766
+    "updated_at": "2026-12-20T23:25:27Z",
+    "score": 0.31763
   },
   {
     "id": 538746,
@@ -95,14 +110,14 @@
     "full_name": "ruby/ruby",
     "html_url": "https://github.com/ruby/ruby",
     "description": "The Ruby Programming Language",
-    "stargazers_count": 23909,
+    "stargazers_count": 23910,
     "forks_count": 5737,
-    "watchers_count": 23909,
-    "subscribers_count": 1041,
-    "open_issues_count": 892,
+    "watchers_count": 23910,
+    "subscribers_count": 1040,
+    "open_issues_count": 898,
     "language": "Ruby",
-    "updated_at": "2026-12-20T01:35:38Z",
-    "score": 0.19301
+    "updated_at": "2026-12-21T06:38:44Z",
+    "score": 0.19295
   },
   {
     "id": 149121954,
@@ -110,13 +125,13 @@
     "full_name": "openjdk/jdk",
     "html_url": "https://github.com/openjdk/jdk",
     "description": "JDK main-line development https://openjdk.org/projects/jdk",
-    "stargazers_count": 23636,
-    "forks_count": 6572,
-    "watchers_count": 23636,
+    "stargazers_count": 23637,
+    "forks_count": 6573,
+    "watchers_count": 23637,
     "subscribers_count": 366,
-    "open_issues_count": 433,
+    "open_issues_count": 441,
     "language": "Java",
-    "updated_at": "2026-12-20T04:03:44Z",
+    "updated_at": "2026-12-21T03:33:21Z",
     "score": 0.17315
   },
   {
@@ -126,13 +141,13 @@
     "html_url": "https://github.com/dart-lang/sdk",
     "description": "The Dart SDK, including the VM, JS and Wasm compilers, analysis, core libraries, and more.",
     "stargazers_count": 11381,
-    "forks_count": 1976,
+    "forks_count": 1978,
     "watchers_count": 11381,
     "subscribers_count": 289,
-    "open_issues_count": 8592,
+    "open_issues_count": 8594,
     "language": "Dart",
-    "updated_at": "2026-12-20T04:28:09Z",
-    "score": 0.11201
+    "updated_at": "2026-12-21T05:59:00Z",
+    "score": 0.11193
   },
   {
     "id": 4072305,
@@ -147,7 +162,7 @@
     "open_issues_count": 311,
     "language": "Haskell",
     "updated_at": "2026-12-19T09:47:01Z",
-    "score": 0.05131
+    "score": 0.0513
   },
   {
     "id": 8183570,
@@ -158,11 +173,11 @@
     "stargazers_count": 2377,
     "forks_count": 674,
     "watchers_count": 2377,
-    "subscribers_count": 28,
-    "open_issues_count": 2438,
+    "subscribers_count": 29,
+    "open_issues_count": 2452,
     "language": "Perl",
-    "updated_at": "2026-12-18T23:47:15Z",
-    "score": 0.02656
+    "updated_at": "2026-12-20T18:53:13Z",
+    "score": 0.02662
   },
   {
     "id": 19646830,

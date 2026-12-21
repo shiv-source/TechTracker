@@ -5,14 +5,14 @@
     "full_name": "spring-projects/spring-boot",
     "html_url": "https://github.com/spring-projects/spring-boot",
     "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
-    "stargazers_count": 82019,
-    "forks_count": 41988,
-    "watchers_count": 82019,
+    "stargazers_count": 82023,
+    "forks_count": 41985,
+    "watchers_count": 82023,
     "subscribers_count": 3318,
-    "open_issues_count": 523,
+    "open_issues_count": 527,
     "language": "Java",
-    "updated_at": "2026-12-20T05:44:30Z",
-    "score": 0.89963
+    "updated_at": "2026-12-21T03:03:51Z",
+    "score": 0.8996
   },
   {
     "id": 4164482,
@@ -20,14 +20,14 @@
     "full_name": "django/django",
     "html_url": "https://github.com/django/django",
     "description": "The Web framework for perfectionists with deadlines.",
-    "stargazers_count": 90250,
-    "forks_count": 34497,
-    "watchers_count": 90250,
+    "stargazers_count": 90269,
+    "forks_count": 34513,
+    "watchers_count": 90269,
     "subscribers_count": 2261,
-    "open_issues_count": 568,
+    "open_issues_count": 571,
     "language": "Python",
-    "updated_at": "2026-12-20T07:18:29Z",
-    "score": 0.87867
+    "updated_at": "2026-12-21T06:15:35Z",
+    "score": 0.87883
   },
   {
     "id": 1148753,
@@ -35,14 +35,14 @@
     "full_name": "spring-projects/spring-framework",
     "html_url": "https://github.com/spring-projects/spring-framework",
     "description": "Spring Framework",
-    "stargazers_count": 60366,
-    "forks_count": 39818,
-    "watchers_count": 60366,
+    "stargazers_count": 60364,
+    "forks_count": 39813,
+    "watchers_count": 60364,
     "subscribers_count": 3271,
     "open_issues_count": 512,
     "language": "Java",
-    "updated_at": "2026-12-19T23:42:28Z",
-    "score": 0.7379
+    "updated_at": "2026-12-21T08:24:07Z",
+    "score": 0.7378
   },
   {
     "id": 20904437,
@@ -50,14 +50,14 @@
     "full_name": "gin-gonic/gin",
     "html_url": "https://github.com/gin-gonic/gin",
     "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
-    "stargazers_count": 89761,
-    "forks_count": 8862,
-    "watchers_count": 89761,
+    "stargazers_count": 89764,
+    "forks_count": 8864,
+    "watchers_count": 89764,
     "subscribers_count": 1376,
-    "open_issues_count": 857,
+    "open_issues_count": 859,
     "language": "Go",
-    "updated_at": "2026-12-20T07:43:02Z",
-    "score": 0.69732
+    "updated_at": "2026-12-21T08:24:57Z",
+    "score": 0.69726
   },
   {
     "id": 237159,
@@ -65,14 +65,14 @@
     "full_name": "expressjs/express",
     "html_url": "https://github.com/expressjs/express",
     "description": "Fast, unopinionated, minimalist web framework for node.",
-    "stargazers_count": 69804,
-    "forks_count": 25790,
-    "watchers_count": 69804,
+    "stargazers_count": 69791,
+    "forks_count": 25799,
+    "watchers_count": 69791,
     "subscribers_count": 1696,
-    "open_issues_count": 271,
+    "open_issues_count": 275,
     "language": "JavaScript",
-    "updated_at": "2026-12-20T06:52:34Z",
-    "score": 0.66696
+    "updated_at": "2026-12-21T03:35:14Z",
+    "score": 0.6669
   },
   {
     "id": 596892,
@@ -80,14 +80,14 @@
     "full_name": "pallets/flask",
     "html_url": "https://github.com/pallets/flask",
     "description": "The Python micro framework for building web applications.",
-    "stargazers_count": 73683,
-    "forks_count": 17367,
-    "watchers_count": 73683,
-    "subscribers_count": 2163,
+    "stargazers_count": 73681,
+    "forks_count": 17373,
+    "watchers_count": 73681,
+    "subscribers_count": 2164,
     "open_issues_count": 4,
     "language": "Python",
-    "updated_at": "2026-12-20T05:23:01Z",
-    "score": 0.65416
+    "updated_at": "2026-12-21T08:18:30Z",
+    "score": 0.65414
   },
   {
     "id": 8514,
@@ -95,14 +95,14 @@
     "full_name": "rails/rails",
     "html_url": "https://github.com/rails/rails",
     "description": "Ruby on Rails",
-    "stargazers_count": 59143,
-    "forks_count": 22430,
-    "watchers_count": 59143,
-    "subscribers_count": 2343,
-    "open_issues_count": 1672,
+    "stargazers_count": 59139,
+    "forks_count": 22433,
+    "watchers_count": 59139,
+    "subscribers_count": 2342,
+    "open_issues_count": 1664,
     "language": "Ruby",
-    "updated_at": "2026-12-19T22:50:41Z",
-    "score": 0.60908
+    "updated_at": "2026-12-21T06:39:48Z",
+    "score": 0.60889
   },
   {
     "id": 80945428,
@@ -110,14 +110,14 @@
     "full_name": "nestjs/nest",
     "html_url": "https://github.com/nestjs/nest",
     "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
-    "stargazers_count": 77293,
-    "forks_count": 8599,
-    "watchers_count": 77293,
+    "stargazers_count": 77305,
+    "forks_count": 8600,
+    "watchers_count": 77305,
     "subscribers_count": 762,
-    "open_issues_count": 58,
+    "open_issues_count": 51,
     "language": "TypeScript",
-    "updated_at": "2026-12-20T06:47:54Z",
-    "score": 0.5837
+    "updated_at": "2026-12-21T08:06:31Z",
+    "score": 0.58362
   },
   {
     "id": 17620347,
@@ -125,14 +125,14 @@
     "full_name": "dotnet/aspnetcore",
     "html_url": "https://github.com/dotnet/aspnetcore",
     "description": "ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux.",
-    "stargazers_count": 38582,
-    "forks_count": 10902,
-    "watchers_count": 38582,
+    "stargazers_count": 38585,
+    "forks_count": 10905,
+    "watchers_count": 38585,
     "subscribers_count": 1428,
-    "open_issues_count": 4691,
+    "open_issues_count": 4692,
     "language": "C#",
-    "updated_at": "2026-12-19T19:48:58Z",
-    "score": 0.40428
+    "updated_at": "2026-12-21T00:42:32Z",
+    "score": 0.40427
   },
   {
     "id": 7548986,
@@ -140,14 +140,14 @@
     "full_name": "laravel/framework",
     "html_url": "https://github.com/laravel/framework",
     "description": "Laravel is a web application framework with expressive, elegant syntax.",
-    "stargazers_count": 35426,
-    "forks_count": 12204,
-    "watchers_count": 35426,
+    "stargazers_count": 35429,
+    "forks_count": 12205,
+    "watchers_count": 35429,
     "subscribers_count": 941,
-    "open_issues_count": 129,
+    "open_issues_count": 136,
     "language": "PHP",
-    "updated_at": "2026-12-20T03:36:51Z",
-    "score": 0.3271
+    "updated_at": "2026-12-21T08:10:27Z",
+    "score": 0.32718
   },
   {
     "id": 3577919,
@@ -155,14 +155,14 @@
     "full_name": "beego/beego",
     "html_url": "https://github.com/beego/beego",
     "description": "beego is an open-source, high-performance web framework for the Go programming language.",
-    "stargazers_count": 32481,
+    "stargazers_count": 32480,
     "forks_count": 5555,
-    "watchers_count": 32481,
+    "watchers_count": 32480,
     "subscribers_count": 1137,
     "open_issues_count": 20,
     "language": "Go",
-    "updated_at": "2026-12-20T07:05:48Z",
-    "score": 0.27198
+    "updated_at": "2026-12-20T16:28:26Z",
+    "score": 0.27195
   },
   {
     "id": 11551538,
@@ -170,14 +170,14 @@
     "full_name": "koajs/koa",
     "html_url": "https://github.com/koajs/koa",
     "description": "Expressive middleware for node.js using ES2017 async functions",
-    "stargazers_count": 35671,
-    "forks_count": 3350,
-    "watchers_count": 35671,
+    "stargazers_count": 35679,
+    "forks_count": 3352,
+    "watchers_count": 35679,
     "subscribers_count": 804,
-    "open_issues_count": 36,
+    "open_issues_count": 37,
     "language": "JavaScript",
-    "updated_at": "2026-12-19T18:52:36Z",
-    "score": 0.27039
+    "updated_at": "2026-12-21T00:10:02Z",
+    "score": 0.27044
   },
   {
     "id": 3757512,
@@ -185,14 +185,14 @@
     "full_name": "balderdashy/sails",
     "html_url": "https://github.com/balderdashy/sails",
     "description": "Realtime MVC Framework for Node.js",
-    "stargazers_count": 22769,
+    "stargazers_count": 22768,
     "forks_count": 1907,
-    "watchers_count": 22769,
+    "watchers_count": 22768,
     "subscribers_count": 617,
     "open_issues_count": 599,
     "language": "JavaScript",
-    "updated_at": "2026-12-19T20:31:39Z",
-    "score": 0.17432
+    "updated_at": "2026-12-20T12:12:24Z",
+    "score": 0.1743
   },
   {
     "id": 13258039,
@@ -200,14 +200,14 @@
     "full_name": "aio-libs/aiohttp",
     "html_url": "https://github.com/aio-libs/aiohttp",
     "description": "Asynchronous HTTP client/server framework for asyncio and Python",
-    "stargazers_count": 16638,
-    "forks_count": 2636,
-    "watchers_count": 16638,
+    "stargazers_count": 16641,
+    "forks_count": 2638,
+    "watchers_count": 16641,
     "subscribers_count": 237,
-    "open_issues_count": 419,
+    "open_issues_count": 412,
     "language": "Python",
-    "updated_at": "2026-12-20T01:08:09Z",
-    "score": 0.12349
+    "updated_at": "2026-12-21T05:23:38Z",
+    "score": 0.12344
   },
   {
     "id": 2163263,
@@ -222,7 +222,7 @@
     "open_issues_count": 64,
     "language": "JavaScript",
     "updated_at": "2026-12-18T16:55:26Z",
-    "score": 0.10453
+    "score": 0.10454
   },
   {
     "id": 7040500,
@@ -230,14 +230,14 @@
     "full_name": "falconry/falcon",
     "html_url": "https://github.com/falconry/falcon",
     "description": "The no-magic web API and microservices framework for Python developers, with a focus on reliability and performance at scale.",
-    "stargazers_count": 9822,
+    "stargazers_count": 9823,
     "forks_count": 1064,
-    "watchers_count": 9822,
+    "watchers_count": 9823,
     "subscribers_count": 249,
     "open_issues_count": 165,
     "language": "Python",
-    "updated_at": "2026-12-20T00:47:05Z",
-    "score": 0.06539
+    "updated_at": "2026-12-20T21:30:23Z",
+    "score": 0.0654
   },
   {
     "id": 239940,
@@ -246,13 +246,13 @@
     "html_url": "https://github.com/bottlepy/bottle",
     "description": "bottle.py is a fast and simple micro-framework for python web-applications.",
     "stargazers_count": 8801,
-    "forks_count": 1517,
+    "forks_count": 1519,
     "watchers_count": 8801,
     "subscribers_count": 300,
     "open_issues_count": 297,
     "language": "Python",
     "updated_at": "2026-12-20T06:35:54Z",
-    "score": 0.06414
+    "score": 0.06416
   },
   {
     "id": 26726495,
@@ -260,14 +260,14 @@
     "full_name": "go-swagger/go-swagger",
     "html_url": "https://github.com/go-swagger/go-swagger",
     "description": "Swagger 2.0 implementation for go",
-    "stargazers_count": 10005,
+    "stargazers_count": 10004,
     "forks_count": 1312,
-    "watchers_count": 10005,
-    "subscribers_count": 110,
-    "open_issues_count": 92,
+    "watchers_count": 10004,
+    "subscribers_count": 109,
+    "open_issues_count": 90,
     "language": "Go",
-    "updated_at": "2026-12-19T14:53:22Z",
-    "score": 0.06309
+    "updated_at": "2026-12-20T17:56:47Z",
+    "score": 0.06304
   },
   {
     "id": 206483,
@@ -275,14 +275,14 @@
     "full_name": "apache/maven",
     "html_url": "https://github.com/apache/maven",
     "description": "Apache Maven core",
-    "stargazers_count": 5399,
-    "forks_count": 3041,
-    "watchers_count": 5399,
+    "stargazers_count": 5400,
+    "forks_count": 3043,
+    "watchers_count": 5400,
     "subscribers_count": 221,
-    "open_issues_count": 705,
+    "open_issues_count": 706,
     "language": "Java",
-    "updated_at": "2026-12-20T05:47:38Z",
-    "score": 0.05211
+    "updated_at": "2026-12-21T04:42:36Z",
+    "score": 0.05215
   },
   {
     "id": 37173512,
@@ -290,13 +290,13 @@
     "full_name": "bladejava/blade",
     "html_url": "https://github.com/bladejava/blade",
     "description": "Full-stack Java for coding agents: Postgres, login, typed React pages, durable jobs and MCP in one project.",
-    "stargazers_count": 5868,
-    "forks_count": 1150,
-    "watchers_count": 5868,
+    "stargazers_count": 5869,
+    "forks_count": 1149,
+    "watchers_count": 5869,
     "subscribers_count": 272,
-    "open_issues_count": 2,
+    "open_issues_count": 0,
     "language": "Java",
-    "updated_at": "2026-12-18T20:29:36Z",
+    "updated_at": "2026-12-20T23:24:42Z",
     "score": 0.038
   },
   {
@@ -306,13 +306,13 @@
     "html_url": "https://github.com/Pylons/pyramid",
     "description": "Pyramid - A Python web framework",
     "stargazers_count": 4105,
-    "forks_count": 907,
+    "forks_count": 908,
     "watchers_count": 4105,
     "subscribers_count": 154,
-    "open_issues_count": 67,
+    "open_issues_count": 68,
     "language": "Python",
     "updated_at": "2026-12-11T11:12:34Z",
-    "score": 0.02164
+    "score": 0.02168
   },
   {
     "id": 57436777,
@@ -327,6 +327,6 @@
     "open_issues_count": 282,
     "language": "Python",
     "updated_at": "2026-12-11T08:05:20Z",
-    "score": 0.00299
+    "score": 0.00301
   }
 ]
